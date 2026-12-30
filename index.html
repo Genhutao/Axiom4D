@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d0f17">
+  <title>Axiom 4D · 四维游戏引擎</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./app/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="34" height="36" viewBox="0 0 36 38" fill="none" aria-hidden="true">
+        <path d="M18 2 33 10.5V27.5L18 36 3 27.5V10.5Z M3 10.5 18 19 33 10.5 M18 19V36" stroke="#baa9ff" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M18 2V11L25 15V23L18 27 11 23V15L18 11 M11 23 3 27.5 M25 23 33 27.5" stroke="#9070fa" stroke-width="1.9" stroke-linejoin="round"/>
+      </svg>
+      <span>AXIOM<span class="brand4">4D</span></span>
+    </div>
+    <nav aria-label="主导航">
+      <button id="lab-tab" aria-pressed="true"><i data-icon="cube"></i><span>空间实验室</span></button>
+      <button id="studio-tab" aria-pressed="false"><i data-icon="layers"></i><span>场景编辑</span></button>
+      <button id="game-tab" aria-pressed="false"><i data-icon="game"></i><span>游戏演示</span></button>
+    </nav>
+    <div class="header-right">
+      <button id="metrics" class="metrics" title="查看渲染统计" aria-label="渲染统计">
+        <span id="backend">WebGL</span><span class="green"></span><b id="fps">– FPS</b>
+      </button>
+      <div class="sep"></div>
+      <button class="icon" data-icon="help" id="help" title="操作指南" aria-label="操作指南"></button>
+      <button class="icon" data-icon="expand" id="fullscreen" title="全屏 (F)" aria-label="全屏"></button>
+    </div>
+  </header>
+  <main>
+    <section id="view" aria-label="四维场景">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <canvas id="solid" aria-hidden="true" hidden></canvas>
+      <canvas id="viewport" aria-label="拖动旋转视角，按住 Shift 拖动进行四维旋转，滚轮缩放" tabindex="0"></canvas>
+      <div class="lab-only" id="lab-hud">
+        <div class="ident">
+          <div class="title"><h1 id="object-name">超立方体</h1><span class="tag" id="object-code">8-CELL</span></div>
+          <div class="topology" id="topology"></div>
+        </div>
+        <div class="mouse-hints">
+          <span><i data-icon="mouse"></i>拖动旋转</span>
+          <span><kbd>Shift</kbd> + 拖动四维旋转</span>
+          <span><i data-icon="scroll"></i>滚轮缩放</span>
+        </div>
+        <canvas id="gizmo" width="236" height="236" aria-hidden="true"></canvas>
+        <div id="empty" hidden>当前截面为空，请调整 W 坐标</div>
+        <div class="floating" id="transport">
+          <button class="icon play" id="play" data-icon="pause" aria-label="暂停旋转" title="暂停旋转 (空格)"></button>
+          <label class="speed" title="旋转速度">
+            <select id="speed" aria-label="旋转速度">
+              <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+              <option value="1" selected>1.0×</option><option value="1.5">1.5×</option>
+              <option value="2">2.0×</option><option value="4">4.0×</option>
+            </select><i data-icon="down"></i>
+          </label>
+          <div class="sep"></div>
+          <button class="icon" id="fit" data-icon="fit" title="复位视角 (R)" aria-label="复位视角"></button>
+          <button class="icon" id="capture" data-icon="camera" title="导出 PNG" aria-label="导出 PNG"></button>
+          <button class="icon" id="save" data-icon="save" title="导出场景" aria-label="导出场景"></button>
+          <button class="icon" id="load" data-icon="open" title="载入场景" aria-label="载入场景"></button>
+          <input id="file" type="file" accept=".json,application/json" hidden>
+        </div>
+        <div class="zoom floating">
+          <button class="icon" id="minus" data-icon="minus" aria-label="缩小" title="缩小"></button>
+          <button id="scale" title="恢复 100% 缩放">100%</button>
+          <button class="icon" id="plus" data-icon="plus" aria-label="放大" title="放大"></button>
+        </div>
+      </div>
+      <div id="studio-hud" hidden>
+        <div class="ident">
+          <div class="title"><h1 id="studio-mode">编辑模式</h1><span class="tag">STAGE 4D</span></div>
+          <div class="topology"><span id="object-count"></span><span id="stage-time">0 s</span></div>
+        </div>
+        <div class="mouse-hints" id="studio-hints">拖动物体中心移动 · 拖动背景旋转视角 · 滚轮缩放</div>
+        <div class="floating" id="studio-tools">
+          <button class="icon play" id="studio-play" data-icon="play" title="试运行" aria-label="试运行"></button>
+          <button class="icon" id="studio-stop" data-icon="stop" title="停止并回到编辑" aria-label="停止并回到编辑"></button>
+          <div class="sep"></div>
+          <button class="icon" id="undo" data-icon="undo" title="撤销" aria-label="撤销"></button>
+          <button class="icon" id="redo" data-icon="redo" title="重做" aria-label="重做"></button>
+          <button class="icon" id="studio-fit" data-icon="fit" title="复位视角" aria-label="复位视角"></button>
+          <div class="sep"></div>
+          <button class="icon" id="stage-save" data-icon="save" title="导出 Stage4 场景" aria-label="导出 Stage4 场景"></button>
+          <button class="icon" id="stage-open" data-icon="open" title="载入 Stage4 场景" aria-label="载入 Stage4 场景"></button>
+          <input id="stage-file" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+      <div id="game-hud" hidden>
+        <button class="icon floating" id="sound" data-icon="silent" aria-label="开启音效" aria-pressed="false" title="开启音效"></button>
+        <button class="icon floating" id="hud-pause" data-icon="pause" aria-label="暂停飞行" hidden></button>
+        <div class="hudtop"><div class="life"></div><div id="gate"></div><strong id="score"></strong></div>
+        <div class="progress"><span></span></div>
+        <div id="phase"></div>
+        <div class="game-action"><div id="outcome"></div><button id="start" class="primary">开始飞行</button></div>
+        <div id="touch">
+          <div class="pad" id="pad"><div></div></div>
+          <button data-touch="KeyQ">W −</button><button data-touch="KeyE">W +</button>
+        </div>
+      </div>
+      <div id="readout" hidden></div>
+      <button class="icon floating" id="show-panel" data-icon="tune" title="显示控制面板" aria-label="显示控制面板"></button>
+      <output id="toast" role="status" hidden></output>
+    </section>
+    <aside id="panel" aria-label="控制面板">
+      <div class="panel-head">
+        <i data-icon="tune"></i><h2 id="panel-title">场景控制</h2>
+        <button id="reset" class="icon lab-only" data-icon="reset" title="重置场景" aria-label="重置场景"></button>
+        <button class="icon" id="collapse" data-icon="panel" aria-label="收起面板" title="收起面板"></button>
+      </div>
+      <div class="lab-only" id="lab-controls">
+        <section>
+          <h3>正多胞体</h3>
+          <div id="models"></div>
+        </section>
+        <section>
+          <h3>投影方式</h3>
+          <div class="modes">
+            <button data-mode="perspective" aria-pressed="true">透视</button>
+            <button data-mode="parallel" aria-pressed="false">正交</button>
+            <button data-mode="slice" aria-pressed="false">切片</button>
+          </div>
+          <div id="perspective-opt"></div>
+          <div id="slice-opt" hidden>
+            <button id="solid-switch" class="solid-toggle" aria-pressed="true">实体光照</button>
+          </div>
+          <p id="parallel-opt" hidden>沿 W 轴平行投影到三维空间</p>
+        </section>
+        <section>
+          <h3>旋转平面<button class="text-btn" id="zero" title="清零六个旋转角">归零</button></h3>
+          <div id="angles"></div>
+        </section>
+        <section>
+          <h3>显示选项</h3>
+          <div class="switches">
+            <button role="switch" aria-checked="true" data-option="faces">表面<span></span></button>
+            <button role="switch" aria-checked="true" data-option="points">顶点<span></span></button>
+            <button role="switch" aria-checked="true" data-option="grid">网格<span></span></button>
+          </div>
+        </section>
+      </div>
+      <div id="studio-controls" hidden>
+        <section>
+          <h3>场景对象<span><button id="new" class="text-btn">新建空场景</button> <button id="preset" class="text-btn">载入示例</button></span></h3>
+          <div class="editor-row"><select id="objects" aria-label="选择对象"></select>
+            <button class="icon" id="duplicate" data-icon="copy" title="复制所选" aria-label="复制所选"></button>
+            <button class="icon" id="delete" data-icon="trash" title="删除所选" aria-label="删除所选"></button>
+          </div>
+          <div class="editor-row"><select id="new-shape" aria-label="新增物体类型"></select><button id="add"><i data-icon="plus"></i>添加</button></div>
+          <p id="no-object" hidden>选择一个形体并添加到场景中。</p>
+          <p id="sim-info" hidden>正在预览副本。导出可保存当前进度，停止后返回原场景。</p>
+          <div class="editor-row">
+            <button id="stage-solid" class="solid-toggle" aria-pressed="false">实体切片</button>
+            <label id="section-depth" class="depth" hidden>W <input type="number" min="-10000" max="10000" step="0.1" value="0"></label>
+          </div>
+        </section>
+        <fieldset id="fields">
+          <section>
+            <h3>对象属性<label class="visible"><input id="obj-visible" type="checkbox"> 可见</label></h3>
+            <div class="editor-row"><input type="text" id="obj-name" maxlength="96" aria-label="物体名称"><input type="color" id="obj-color" aria-label="颜色"></div>
+            <div class="pairs" id="appearance"></div>
+            <h4>空间坐标</h4><div class="pairs" id="position"></div>
+            <details open><summary>旋转角度 · °</summary><div class="pairs" id="rotation"></div></details>
+            <details><summary>旋转速度 · °/s</summary><div class="pairs" id="spin"></div></details>
+          </section>
+          <section>
+            <h3>碰撞体</h3>
+            <select id="body-type" aria-label="碰撞体类型">
+              <option value="off">无</option><option value="dynamic-sphere">动态 · 四维球</option>
+              <option value="dynamic-box">动态 · 轴对齐超盒</option><option value="static-sphere">静态 · 四维球</option>
+              <option value="static-box">静态 · 轴对齐超盒</option>
+              <option value="dynamic-obb">动态 · 定向超盒</option><option value="static-obb">静态 · 定向超盒</option>
+              <option value="kinematic-sphere">运动学 · 四维球</option><option value="kinematic-box">运动学 · 轴对齐超盒</option>
+              <option value="kinematic-obb">运动学 · 定向超盒</option>
+            </select>
+            <div id="body-opt"><div class="pairs" id="mass"></div><h4>线速度</h4><div class="pairs" id="velocity"></div></div>
+          </section>
+        </fieldset>
+        <fieldset id="gravity-fields">
+          <section><h3>场景重力</h3><div class="pairs" id="gravity"></div></section>
+        </fieldset>
+      </div>
+      <div id="game-controls" hidden>
+        <section>
+          <div class="eyebrow">PHASE RUNNER</div>
+          <h2>相位穿梭</h2>
+          <p>穿过青色信标标出的安全通道，收集金色晶体。接近障碍时切换 W 层，避开红色屏障。</p>
+          <button class="primary" id="pause-game">开始飞行</button>
+          <button id="retry" class="secondary">重新开始</button>
+          <div class="replays">
+            <button id="replay" disabled>回放</button>
+            <button id="tape-save" disabled>导出录像</button>
+            <button id="tape-load">载入录像</button>
+            <input id="tape-file" type="file" accept=".json,application/json" hidden>
+          </div>
+        </section>
+        <section>
+          <h3>飞行数据</h3>
+          <dl id="flight-stats"></dl>
+        </section>
+        <section>
+          <h3>操作</h3>
+          <dl><dt>平面移动</dt><dd>W A S D / 方向键</dd><dt>切换 W 层</dt><dd>Q / E</dd><dt>暂停与继续</dt><dd>空格</dd><dt>重新开始</dt><dd>R</dd></dl>
+          <p>触屏可用左侧摇杆移动，右侧按钮切层。</p>
+        </section>
+      </div>
+    </aside>
+  </main>
+  <dialog id="guide">
+    <div class="panel-head"><i data-icon="help"></i><h2>操作指南</h2><button class="icon" id="close" data-icon="close" aria-label="关闭"></button></div>
+    <div class="guide-content">
+      <h3>探索第四个空间轴</h3>
+      <p>四维空间中的一个点由 X、Y、Z、W 决定。试着选中超立方体，清零旋转角，再缓慢拖动 XW 滑杆，观察内外两个立方体如何交换位置。</p>
+      <p>透视模式按 W 距离缩放。正交模式平行投影到三维。切片模式只显示与指定 W 平面相交的部分。三种模式都可拖动观察三维结果。</p>
+      <dl>
+        <dt>旋转三维视角</dt><dd>拖动</dd><dt>旋转 XW / YW</dt><dd>Shift + 拖动</dd>
+        <dt>缩放视图</dt><dd>滚轮 / 双指捏合</dd><dt>播放或暂停</dt><dd>空格</dd>
+        <dt>复位视角</dt><dd>R</dd><dt>切换全屏</dt><dd>F</dd>
+      </dl>
+      <p>在「游戏演示」里，用方向键移动，按 Q 或 E 切换 W 层。对准青色通道，保持耐久抵达终点。</p>
+      <p>暂停后可导出当前飞行的输入录像。回放时点击「接管飞行」可继续操控。游戏音效默认关闭，可点击扬声器开启。</p>
+      <p>在「场景编辑」里，拖动物体中心调整位置，点击播放试运行。停止会恢复编辑前的状态。编辑器和物理沙盒共用 Stage4 场景格式，实验室配置请在实验室中导入。</p>
+    </div>
+  </dialog>
+  <noscript>请启用 JavaScript 运行 Axiom 4D。</noscript>
+  <script type="module" src="./app/main.js"></script>
+</body>
+</html>

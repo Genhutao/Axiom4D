@@ -1,0 +1,46 @@
+[
+  {
+    "name": "chromium",
+    "version": "161.0.8219.4",
+    "backend": "WebGL 2",
+    "seconds": 54.58,
+    "outcome": "抵达终点",
+    "score": "得分 08760",
+    "crystals": "40 / 40",
+    "hp": 5,
+    "clusterObjects": 24
+  },
+  {
+    "name": "edge",
+    "version": "159.0.4402.78",
+    "backend": "WebGL 2",
+    "seconds": 56.59,
+    "outcome": "抵达终点",
+    "score": "得分 08760",
+    "crystals": "40 / 40",
+    "hp": 5,
+    "clusterObjects": 24
+  },
+  {
+    "name": "firefox",
+    "version": "162.0.1",
+    "backend": "WebGL 2",
+    "seconds": 54.45,
+    "outcome": "抵达终点",
+    "score": "得分 08760",
+    "crystals": "40 / 40",
+    "hp": 5,
+    "clusterObjects": 24
+  },
+  {
+    "name": "webkit",
+    "version": "27.2",
+    "backend": "WebGL 2",
+    "seconds": 67.41,
+    "outcome": "抵达终点",
+    "score": "得分 08760",
+    "crystals": "40 / 40",
+    "hp": 5,
+    "clusterObjects": 24
+  }
+]

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+dist/*.js linguist-generated=true
+Axiom4D.html linguist-generated=true
+examples/*.html linguist-generated=true
+docs/results/** linguist-generated=true

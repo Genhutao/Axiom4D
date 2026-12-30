@@ -1,0 +1,9 @@
+node_modules/
+artifacts/
+/Axiom4D-*.zip
+/SHA256SUMS.txt
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store

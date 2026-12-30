@@ -1,0 +1,24 @@
+
+> axiom4d@0.1.0 bench
+> node bench/geometry.js && node bench/physics.js && node bench/obb.js && node bench/runtime.js && node bench/scene.js && node bench/render.js
+
+4D transform + translation, 32768 points (float64), batches of 12  p50=0.29906 ms/op  p95=1.15177 ms/op  109.6 M vertices/s
+W sweep, tesseract (8 cells), batches of 300  p50=0.00293 ms/op  p95=0.01394 ms/op  341297 sections/s
+W sweep, cell24 (24 cells), batches of 160  p50=0.00947 ms/op  p95=0.08028 ms/op  105611 sections/s
+W sweep, cell120 (120 cells), batches of 20  p50=0.05521 ms/op  p95=0.31501 ms/op  18114 sections/s
+W sweep, cell600 (600 cells), batches of 20  p50=0.08186 ms/op  p95=0.27849 ms/op  12216 sections/s
+World4 1024 bodies + 8 walls, span 24, 120 Hz (120 samples)  p50=0.838 ms  p95=3.405 ms  pairs=14.4  contacts=11.0
+World4 512 bodies + 8 walls, span 6, 120 Hz (120 samples)  p50=1.332 ms  p95=7.855 ms  pairs=326.3  contacts=44.3
+World4 1200 units/s between thin walls, 32 sensors (120 samples)  p50=0.105 ms  p95=0.334 ms  pairs=43.8  contacts=29.0
+World4 512 bullets at 1200 units/s, simultaneous (120 samples)  p50=1.122 ms  p95=11.929 ms  pairs=1024.0  contacts=512.0
+World4 512 bullets at 1200 units/s, staggered (120 samples)  p50=1.654 ms  p95=9.967 ms  pairs=1024.0  contacts=512.0
+World4 8 sphere sweeps over 1032 bodies (120 samples)  p50=0.225 ms  p95=0.920 ms
+OBB4 overlap and minimum translation, fixed axes (1024 queries/batch)  p50=0.486 us/query  p95=1.849 us/query
+OBB4 overlap and minimum translation, changing axes (256 queries/batch)  p50=2.668 us/query  p95=15.562 us/query
+OBB4 linear box sweep (1024 queries/batch)  p50=1.416 us/query  p95=3.888 us/query
+OBB4 rounded sphere sweep (512 queries/batch)  p50=0.781 us/query  p95=6.191 us/query
+Scene 16384 entities, four archetypes, 4D integration + input, 20-tick batches  p50=0.1708 ms/tick  p95=0.3936 ms/tick  95.9 M updates/s
+Stage4 64 dynamic + 8 walls, 2 x 120 Hz steps + CPU projection, 120 frames  p50=0.613 ms/frame  p95=3.085 ms/frame  saved=71860 chars
+8 cells, CPU projection + GPU buffer packing: median 0.0231 ms/frame, p95 0.1387 ms/frame (50-frame batches)
+600 cells, CPU projection + GPU buffer packing: median 0.4390 ms/frame, p95 2.8167 ms/frame (50-frame batches)
+120 cells, CPU projection + GPU buffer packing: median 0.8567 ms/frame, p95 1.8332 ms/frame (50-frame batches)

@@ -1,0 +1,1964 @@
+{
+  "version": 1,
+  "tick": 0,
+  "time": 0,
+  "gravity": [
+    0,
+    -0.22,
+    0,
+    0
+  ],
+  "camera": {
+    "position": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "view": null,
+    "yaw": 0.51,
+    "pitch": -0.41,
+    "distance4": 5.4,
+    "distance3": 12,
+    "near4": 0.08,
+    "near3": 0.08,
+    "orthographic": false,
+    "zoom": 0.625,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "objects": [
+    {
+      "id": "边界 X-",
+      "mesh": "box4",
+      "position": [
+        -1.7,
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -1.7,
+        0,
+        0,
+        0
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        0.02,
+        1.7,
+        1.7,
+        1.7
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          0.02,
+          1.7,
+          1.7,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "边界 X+",
+      "mesh": "box4",
+      "position": [
+        1.7,
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        1.7,
+        0,
+        0,
+        0
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        0.02,
+        1.7,
+        1.7,
+        1.7
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          0.02,
+          1.7,
+          1.7,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "边界 Y-",
+      "mesh": "box4",
+      "position": [
+        0,
+        -1.7,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0,
+        -1.7,
+        0,
+        0
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        1.7,
+        0.02,
+        1.7,
+        1.7
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          1.7,
+          0.02,
+          1.7,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "边界 Y+",
+      "mesh": "box4",
+      "position": [
+        0,
+        1.7,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0,
+        1.7,
+        0,
+        0
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        1.7,
+        0.02,
+        1.7,
+        1.7
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          1.7,
+          0.02,
+          1.7,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "边界 Z-",
+      "mesh": "box4",
+      "position": [
+        0,
+        0,
+        -1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0,
+        0,
+        -1.7,
+        0
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        1.7,
+        1.7,
+        0.02,
+        1.7
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          1.7,
+          1.7,
+          0.02,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "边界 Z+",
+      "mesh": "box4",
+      "position": [
+        0,
+        0,
+        1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0,
+        0,
+        1.7,
+        0
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        1.7,
+        1.7,
+        0.02,
+        1.7
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          1.7,
+          1.7,
+          0.02,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "边界 W-",
+      "mesh": "box4",
+      "position": [
+        0,
+        0,
+        0,
+        -1.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0,
+        0,
+        0,
+        -1.7
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        1.7,
+        1.7,
+        1.7,
+        0.02
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          1.7,
+          1.7,
+          1.7,
+          0.02
+        ]
+      }
+    },
+    {
+      "id": "边界 W+",
+      "mesh": "box4",
+      "position": [
+        0,
+        0,
+        0,
+        1.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0,
+        0,
+        0,
+        1.7
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "visible": true,
+      "color": 9615085,
+      "opacity": 0.13,
+      "faceOpacity": 0,
+      "lineWidth": 1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 0,
+      "halfExtents": [
+        1.7,
+        1.7,
+        1.7,
+        0.02
+      ],
+      "body": {
+        "shape": "box",
+        "kinematic": false,
+        "mass": 0,
+        "ccd": "auto",
+        "velocity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          1.7,
+          1.7,
+          1.7,
+          0.02
+        ]
+      }
+    },
+    {
+      "id": "粒子 01",
+      "mesh": "tesseract",
+      "position": [
+        -0.95,
+        -0.95,
+        -0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        -0.95,
+        -0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.11,
+      "visible": true,
+      "color": 10453759,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "obb",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.6354773946953937,
+          0.760699314142461,
+          0.7168037417639279,
+          0.5934249552837573
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          0.11,
+          0.11,
+          0.11,
+          0.11
+        ]
+      }
+    },
+    {
+      "id": "粒子 02",
+      "mesh": "cell24",
+      "position": [
+        0.95,
+        -0.95,
+        -0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        -0.95,
+        -0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 6216906,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.48571908646647344,
+          0.8485422425109428,
+          0.5727579716008622,
+          0.5073490430354141
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 03",
+      "mesh": "crossPolytope4",
+      "position": [
+        -0.95,
+        0.95,
+        -0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        0.95,
+        -0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16759638,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.44924876654613755,
+          -0.7709608851056545,
+          0.7870180076690158,
+          0.6761862374496412
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 04",
+      "mesh": "simplex4",
+      "position": [
+        0.95,
+        0.95,
+        -0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        0.95,
+        -0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16748204,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.8647676575839286,
+          -0.8797815378764643,
+          0.765800650776713,
+          0.4534869701599236
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 05",
+      "mesh": "tesseract",
+      "position": [
+        -0.95,
+        -0.95,
+        0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        -0.95,
+        0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.11,
+      "visible": true,
+      "color": 10453759,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "obb",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.49686738536728076,
+          0.8080271944750566,
+          -0.6007885196692077,
+          0.9347487368368311
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          0.11,
+          0.11,
+          0.11,
+          0.11
+        ]
+      }
+    },
+    {
+      "id": "粒子 06",
+      "mesh": "cell24",
+      "position": [
+        0.95,
+        -0.95,
+        0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        -0.95,
+        0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 6216906,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.46677597832318857,
+          0.46421449423453304,
+          -0.4783215218529803,
+          0.9430123778895941
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 07",
+      "mesh": "crossPolytope4",
+      "position": [
+        -0.95,
+        0.95,
+        0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        0.95,
+        0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16759638,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.9610277505961713,
+          -0.6967944798849057,
+          -0.4516808166061528,
+          0.8536039741951971
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 08",
+      "mesh": "simplex4",
+      "position": [
+        0.95,
+        0.95,
+        0.95,
+        -0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        0.95,
+        0.95,
+        -0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16748204,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.8365194892240688,
+          -0.7406606543282978,
+          -0.5301697809403995,
+          0.7432629124619997
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 09",
+      "mesh": "tesseract",
+      "position": [
+        -0.95,
+        -0.95,
+        -0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        -0.95,
+        -0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.11,
+      "visible": true,
+      "color": 10453759,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "obb",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.8602147655780427,
+          0.7774128655708626,
+          0.8943483967331703,
+          -0.57294488605496
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          0.11,
+          0.11,
+          0.11,
+          0.11
+        ]
+      }
+    },
+    {
+      "id": "粒子 10",
+      "mesh": "cell24",
+      "position": [
+        0.95,
+        -0.95,
+        -0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        -0.95,
+        -0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 6216906,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.7546846640328876,
+          0.627947845576913,
+          0.9521282069947337,
+          -0.5028748425617814
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 11",
+      "mesh": "crossPolytope4",
+      "position": [
+        -0.95,
+        0.95,
+        -0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        0.95,
+        -0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16759638,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.8285580024289666,
+          -0.5067219492103905,
+          0.47628507835068734,
+          -0.7165065477052703
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 12",
+      "mesh": "simplex4",
+      "position": [
+        0.95,
+        0.95,
+        -0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        0.95,
+        -0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16748204,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.5335420989900594,
+          -0.901270102679031,
+          0.49939617871167136,
+          -0.8834351180538068
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 13",
+      "mesh": "tesseract",
+      "position": [
+        -0.95,
+        -0.95,
+        0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        -0.95,
+        0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.11,
+      "visible": true,
+      "color": 10453759,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "obb",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.4922679973199265,
+          0.8242440887794363,
+          -0.5590255649798782,
+          -0.4733414235382806
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "halfExtents": [
+          0.11,
+          0.11,
+          0.11,
+          0.11
+        ]
+      }
+    },
+    {
+      "id": "粒子 14",
+      "mesh": "cell24",
+      "position": [
+        0.95,
+        -0.95,
+        0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        -0.95,
+        0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 6216906,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.7991549222966423,
+          0.6608379103287588,
+          -0.7814099225888493,
+          -0.49080085371481247
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 15",
+      "mesh": "crossPolytope4",
+      "position": [
+        -0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        -0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16759638,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          0.6053551279215608,
+          -0.772093046483118,
+          -0.6074184508776524,
+          -0.6825185904160608
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    },
+    {
+      "id": "粒子 16",
+      "mesh": "simplex4",
+      "position": [
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "previousPosition": [
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "previousRotation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin": [
+        0,
+        0.1,
+        0.23,
+        0,
+        0.27,
+        0.14
+      ],
+      "scale": 0.17,
+      "visible": true,
+      "color": 16748204,
+      "opacity": 1,
+      "faceOpacity": 0.06,
+      "lineWidth": 1.1,
+      "lineOpacity": 1,
+      "pointSize": 0,
+      "glow": 2,
+      "body": {
+        "shape": "sphere",
+        "kinematic": false,
+        "mass": 1,
+        "ccd": "auto",
+        "velocity": [
+          -0.84662413064891,
+          -0.8193052126831607,
+          -0.8723803477301262,
+          -0.7772867033052026
+        ],
+        "force": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "restitution": 1,
+        "friction": 0,
+        "damping": 0,
+        "gravityScale": 1,
+        "sensor": false,
+        "enabled": true,
+        "group": 1,
+        "mask": -1,
+        "radius": 0.17
+      }
+    }
+  ]
+}

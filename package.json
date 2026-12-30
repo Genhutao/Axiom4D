@@ -1,0 +1,41 @@
+{
+  "name": "axiom4d",
+  "version": "0.1.0",
+  "description": "A four-dimensional game engine and interactive workbench for the web",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Genhutao/Axiom4D.git"
+  },
+  "homepage": "https://github.com/Genhutao/Axiom4D#readme",
+  "types": "./engine/index.d.ts",
+  "exports": {
+    ".": "./engine/index.js",
+    "./*": "./engine/*.js"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "test": "node --test tests/*.test.js",
+    "bench": "node bench/geometry.js && node bench/physics.js && node bench/obb.js && node bench/runtime.js && node bench/scene.js && node bench/render.js",
+    "test:browser": "node scripts/browser-test.js",
+    "test:all-browsers": "node scripts/browser-test.js --all",
+    "test:pipeline": "node scripts/pipeline-test.js",
+    "test:playthrough": "node scripts/validate-replay.js",
+    "samples": "node scripts/samples.js",
+    "report": "node scripts/report.js",
+    "verify": "node scripts/verify.js",
+    "test:endurance": "node --expose-gc bench/endurance.js",
+    "test:types": "tsc --strict --noEmit --exactOptionalPropertyTypes --target ES2020 --module NodeNext --moduleResolution NodeNext examples/types.ts",
+    "bench:browser": "node bench/browser.js",
+    "test:soak": "node --expose-gc bench/soak.js",
+    "check": "npm run test && npm run test:types && npm run build && npm run test:browser"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.55.0",
+    "typescript": "^5.9.3"
+  }
+}

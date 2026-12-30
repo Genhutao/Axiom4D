@@ -1,0 +1,69 @@
+{
+  "start": "2026-12-29T21:13:33.487Z",
+  "node": "v22.22.2",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "engines": "chromium,edge,firefox,webkit",
+  "jobs": [
+    {
+      "label": "SDK and offline entry points",
+      "started": "2026-12-29T21:13:33.492Z",
+      "status": "passed",
+      "ended": "2026-12-29T21:14:22.379Z"
+    },
+    {
+      "label": "Browser integration",
+      "started": "2026-12-29T21:14:22.380Z",
+      "status": "passed",
+      "ended": "2026-12-29T21:20:15.068Z"
+    },
+    {
+      "label": "WebGL driver lifecycle",
+      "started": "2026-12-29T21:20:15.068Z",
+      "status": "passed",
+      "ended": "2026-12-29T21:21:24.388Z"
+    },
+    {
+      "label": "Complete flight playthrough",
+      "started": "2026-12-29T21:21:24.409Z",
+      "status": "passed",
+      "ended": "2026-12-29T21:26:57.037Z"
+    },
+    {
+      "label": "Frame pacing fixed 1",
+      "started": "2026-12-29T21:26:57.074Z",
+      "status": "passed",
+      "ended": "2026-12-29T21:38:13.854Z"
+    },
+    {
+      "label": "Frame pacing auto 1",
+      "started": "2026-12-29T21:38:13.854Z",
+      "status": "passed",
+      "ended": "2026-12-29T21:48:48.964Z"
+    },
+    {
+      "label": "Frame pacing auto 2",
+      "started": "2026-12-29T21:48:49.039Z",
+      "status": "passed",
+      "ended": "2026-12-29T22:04:30.487Z"
+    },
+    {
+      "label": "Frame pacing fixed 2",
+      "started": "2026-12-29T22:04:30.572Z",
+      "status": "passed",
+      "ended": "2026-12-29T22:15:42.845Z"
+    },
+    {
+      "label": "Frame pacing fixed 3",
+      "started": "2026-12-29T22:15:43.050Z",
+      "status": "passed",
+      "ended": "2026-12-29T22:25:48.289Z"
+    },
+    {
+      "label": "Frame pacing auto 3",
+      "started": "2026-12-29T22:25:48.290Z",
+      "status": "passed",
+      "ended": "2026-12-29T22:31:18.938Z"
+    }
+  ],
+  "ended": "2026-12-29T22:31:18.938Z"
+}
